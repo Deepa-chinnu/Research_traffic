@@ -48127,3 +48127,19 @@ timestamp,date,time,hour,day_of_week,road_name,area_name,latitude,longitude,tomt
 2026-12-09 07:06:54,2026-12-09,07:06:54,7,2,Yeshwanthpur Circle,Yeshwanthpur,13.027,77.554,31,31,1464,1464,1,False,31,31,0.0,open,Mist,mist,16.07,83,1.54,3000,0,6,junction,5000,0,False,success
 2026-12-09 07:06:54,2026-12-09,07:06:54,7,2,Hosur Road,Electronic City,12.892,77.646,30,30,292,292,1,False,30,30,0.0,open,Mist,mist,16.07,83,1.54,3000,0,6,highway,6500,0,False,success
 2026-12-09 07:06:54,2026-12-09,07:06:54,7,2,Silk Board Junction,Electronic City,12.9173,77.6229,13,24,52,28,1,False,13,24,4.58,open,Mist,mist,16.07,83,1.54,3000,0,6,junction,5500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,100 Feet Road,Indiranagar,12.9719,77.6412,15,21,616,440,0.992462,False,15,21,2.86,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,arterial,4000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,CMH Road,Indiranagar,12.9686,77.6403,15,29,1922,994,0.999049,False,15,29,4.83,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,arterial,3500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Trinity Circle,M.G. Road,12.9716,77.6197,23,35,2288,1504,1,False,23,35,3.43,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,junction,5000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Anil Kumble Circle,M.G. Road,12.978,77.599,19,23,351,290,1,False,19,23,1.74,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,junction,5000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Sony World Junction,Koramangala,12.934,77.6165,16,26,1697,1044,1,False,16,26,3.85,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,junction,4000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Sarjapur Road,Koramangala,12.91,77.668,29,38,2045,1561,1,False,29,38,2.37,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,arterial,3800,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Marathahalli Bridge,Whitefield,12.9591,77.701,14,27,170,88,1,False,14,27,4.81,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,bridge,5500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,ITPL Main Road,Whitefield,12.9857,77.7263,15,31,1572,761,0.986339,False,15,31,5.16,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,arterial,4000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Jayanagar 4th Block,Jayanagar,12.925,77.583,16,29,493,272,0.971129,False,16,29,4.48,open,Clouds,broken clouds,22.56,54,3.09,6000,0,4,arterial,3500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,South End Circle,Jayanagar,12.939,77.577,21,30,472,330,0.99,False,21,30,3.0,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,junction,5000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Hebbal Flyover,Hebbal,13.0358,77.597,25,47,750,399,0.999252,False,25,47,4.68,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,flyover,6000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Ballari Road,Hebbal,13.01,77.575,28,36,274,213,0.920085,False,28,36,2.22,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,arterial,5500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Tumkur Road,Yeshwanthpur,13.022,77.551,20,20,422,422,1,False,20,20,0.0,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,highway,6000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Yeshwanthpur Circle,Yeshwanthpur,13.027,77.554,21,32,2161,1418,0.979156,False,21,32,3.44,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,junction,5000,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Hosur Road,Electronic City,12.892,77.646,24,30,365,292,0.98,False,24,30,2.0,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,highway,6500,0,False,success
+2026-12-09 19:08:09,2026-12-09,19:08:09,19,2,Silk Board Junction,Electronic City,12.9173,77.6229,6,24,113,28,1,False,6,24,7.5,open,Clouds,broken clouds,22.56,54,3.09,6000,0,6,junction,5500,0,False,success
